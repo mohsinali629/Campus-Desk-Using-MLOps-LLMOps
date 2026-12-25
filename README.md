@@ -1,6 +1,7 @@
-# Campus Desk | Module 9
+# Campus Desk
 A local mock AI service assigns English campus tickets to accounts, finance, network or general support. It uses one vote per distinct matching token. Ties and unknowns go to general for human triage. This project adapts the Module 9 student kit's evaluation and release exercise to a new domain. All tickets are synthetic.
-
+> ## GitHub
+[Visit GitHub](https://github.com/mohsinali629/Campus-Desk-Using-MLOps-LLMOps.git)
 ## Reproduce from the repository root
 Use Git and Python 3.12 in a clean environment. On Windows activate with `.venv\Scripts\Activate.ps1` in place of the source command.
 
