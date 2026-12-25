@@ -1,0 +1,146 @@
+[
+  {
+    "queue": "accounts",
+    "text": "Reset my password",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "accounts",
+    "text": "My account is locked",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "accounts",
+    "text": "Login fails at home",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "accounts",
+    "text": "Lost my MFA device",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "accounts",
+    "text": "Signin page loops",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "accounts",
+    "text": "Password change failed",
+    "actual": "accounts",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Where is my refund",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Tuition balance",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Incorrect fee amount",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Please resend invoice",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Missing payment",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "finance",
+    "text": "Lab fees due date",
+    "actual": "finance",
+    "correct": true
+  },
+  {
+    "queue": "network",
+    "text": "WiFi drops in class",
+    "actual": "general",
+    "correct": false
+  },
+  {
+    "queue": "network",
+    "text": "No internet in dorm",
+    "actual": "general",
+    "correct": false
+  },
+  {
+    "queue": "network",
+    "text": "VPN fails off campus",
+    "actual": "general",
+    "correct": false
+  },
+  {
+    "queue": "network",
+    "text": "Ethernet port broken",
+    "actual": "network",
+    "correct": true
+  },
+  {
+    "queue": "network",
+    "text": "Network outage",
+    "actual": "network",
+    "correct": true
+  },
+  {
+    "queue": "network",
+    "text": "Slow wifi upstairs",
+    "actual": "general",
+    "correct": false
+  },
+  {
+    "queue": "general",
+    "text": "Library opening hours",
+    "actual": "general",
+    "correct": true
+  },
+  {
+    "queue": "general",
+    "text": "How to renew books",
+    "actual": "general",
+    "correct": true
+  },
+  {
+    "queue": "general",
+    "text": "Bus schedule",
+    "actual": "general",
+    "correct": true
+  },
+  {
+    "queue": "general",
+    "text": "Change my major",
+    "actual": "general",
+    "correct": true
+  },
+  {
+    "queue": "general",
+    "text": "Where is the gym",
+    "actual": "general",
+    "correct": true
+  },
+  {
+    "queue": "general",
+    "text": "Request a transcript",
+    "actual": "general",
+    "correct": true
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "phase": "before",
+    "health": {
+      "status": "ok",
+      "version": "1.0.0"
+    },
+    "probe": {
+      "queue": "network",
+      "version": "1.0.0"
+    },
+    "gate": "PASS",
+    "action": "retain"
+  },
+  {
+    "phase": "staging",
+    "health": {
+      "status": "ok",
+      "version": "1.1.0-rc.1"
+    },
+    "probe": {
+      "queue": "general",
+      "version": "1.1.0-rc.1"
+    },
+    "gate": "BLOCK",
+    "action": "rollback"
+  },
+  {
+    "phase": "recovered",
+    "health": {
+      "status": "ok",
+      "version": "1.0.0"
+    },
+    "probe": {
+      "queue": "network",
+      "version": "1.0.0"
+    },
+    "gate": "PASS",
+    "action": "retain"
+  }
+]

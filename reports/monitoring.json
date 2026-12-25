@@ -1,0 +1,11 @@
+{
+  "requests": 40,
+  "error_rate": 0.1,
+  "p95_ms": 11.9025,
+  "first_mean_chars": 12,
+  "last_mean_chars": 74,
+  "drift_ratio": 6.166666666666667,
+  "drift_alarm": true,
+  "error_alarm": true,
+  "latency_alarm": false
+}

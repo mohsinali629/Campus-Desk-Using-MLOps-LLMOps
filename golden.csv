@@ -1,0 +1,25 @@
+queue,text
+accounts,Reset my password
+accounts,My account is locked
+accounts,Login fails at home
+accounts,Lost my MFA device
+accounts,Signin page loops
+accounts,Password change failed
+finance,Where is my refund
+finance,Tuition balance
+finance,Incorrect fee amount
+finance,Please resend invoice
+finance,Missing payment
+finance,Lab fees due date
+network,WiFi drops in class
+network,No internet in dorm
+network,VPN fails off campus
+network,Ethernet port broken
+network,Network outage
+network,Slow wifi upstairs
+general,Library opening hours
+general,How to renew books
+general,Bus schedule
+general,Change my major
+general,Where is the gym
+general,Request a transcript

@@ -1,0 +1,52 @@
+{
+  "1.0.0": {
+    "run_id": "263ad7c0f5c04254a3cb54dd8658082f",
+    "status": "FINISHED",
+    "metrics": {
+      "network_recall": 1.0,
+      "accuracy": 1.0
+    },
+    "params": {
+      "version": "1.0.0",
+      "model": "token votes",
+      "commit": "094715cb8271304dbc61548a1c4af9d45b1df117",
+      "cases": "24",
+      "python": "3.12.16",
+      "network_terms": "5",
+      "dataset_sha256": "f27118de115f8d004e4e08935382b60efed16a1398882bcdbaebe8cb7d29c200"
+    },
+    "gate": "PASS",
+    "artifacts": [
+      "1.0.0.json",
+      "demo.py",
+      "golden.csv",
+      "requirements.txt",
+      "service.py"
+    ]
+  },
+  "1.1.0-rc.1": {
+    "run_id": "092036f029074d66a1daefce4163d405",
+    "status": "FINISHED",
+    "metrics": {
+      "network_recall": 0.3333333333333333,
+      "accuracy": 0.8333333333333334
+    },
+    "params": {
+      "version": "1.1.0-rc.1",
+      "model": "token votes",
+      "commit": "094715cb8271304dbc61548a1c4af9d45b1df117",
+      "cases": "24",
+      "python": "3.12.16",
+      "network_terms": "2",
+      "dataset_sha256": "f27118de115f8d004e4e08935382b60efed16a1398882bcdbaebe8cb7d29c200"
+    },
+    "gate": "BLOCK",
+    "artifacts": [
+      "1.1.0-rc.1.json",
+      "demo.py",
+      "golden.csv",
+      "requirements.txt",
+      "service.py"
+    ]
+  }
+}

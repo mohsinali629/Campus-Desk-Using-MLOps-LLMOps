@@ -1,0 +1,4 @@
+75a48c23ed453e42505210668e88010f6d3a9c3c  (HEAD -> main) Support standalone ZIP execution and document manual GitHub upload
+2e6c8d6be244a42fbafdb0051207b5a9b5f01f76  Document recovery and preserve measured evidence
+094715cb8271304dbc61548a1c4af9d45b1df117  (tag: v1.1.0-rc.1) Add tracked evaluation, staging rollback, monitoring and CI
+1f656944f641e435aa23e43edb90cec2c1c27fed  (tag: v1.0.0) Implement ticket routing API and freeze synthetic benchmark

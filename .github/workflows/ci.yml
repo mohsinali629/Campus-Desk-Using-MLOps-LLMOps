@@ -1,0 +1,22 @@
+name: Campus release
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python demo.py
+      - run: python demo.py 1.0.0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluation
+          path: reports/
+      - name: Candidate promotion gate (expected to block the regression)
+        run: python demo.py 1.1.0-rc.1
